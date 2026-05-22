@@ -1,0 +1,6 @@
+{
+  "name": "BrainBuddy AI",
+  "description": "A premium AI study assistant platform featuring custom AI chat, interactive quizzes, and instant notes generator, designed for modern students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
